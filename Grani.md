@@ -1,4 +1,4 @@
-@@ -73,5 +73,8 @@ const seedToken: SeedToken = {
+@@ -333.33 @@ const seedToken: SeedToken = {
 
   // Wireframe
   wireframe: false,
